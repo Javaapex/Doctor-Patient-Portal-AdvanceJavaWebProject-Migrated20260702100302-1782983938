@@ -1,0 +1,786 @@
+<testsuites id="" name="" tests="17" failures="0" skipped="0" errors="17" time="27.050293999999997">
+<testsuite name="functional.spec.ts" timestamp="2026-07-02T09:18:05.140Z" hostname="" tests="17" failures="0" skipped="0" time="15.463" errors="17">
+<testcase name="UI route /admin/doctor.jsp loads" classname="functional.spec.ts" time="1.835">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:5:5 › UI route /admin/doctor.jsp loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+       6 |   const response = await page.goto(`${baseUrl}/admin/doctor.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+       7 |   if (response.status() >= 400) {
+    >  8 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+       9 |   }
+      10 |   expect(response.status()).toBeLessThan(400);
+      11 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:8:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-doctor-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-doctor-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/edit_doctor.jsp loads" classname="functional.spec.ts" time="0.73">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:17:5 › UI route /admin/edit_doctor.jsp loads ──────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      18 |   const response = await page.goto(`${baseUrl}/admin/edit_doctor.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      19 |   if (response.status() >= 400) {
+    > 20 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      21 |   }
+      22 |   expect(response.status()).toBeLessThan(400);
+      23 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:20:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-edit-doctor-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-edit-doctor-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/index.jsp loads" classname="functional.spec.ts" time="0.727">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:29:5 › UI route /admin/index.jsp loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      30 |   const response = await page.goto(`${baseUrl}/admin/index.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      31 |   if (response.status() >= 400) {
+    > 32 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      33 |   }
+      34 |   expect(response.status()).toBeLessThan(400);
+      35 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:32:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-index-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-index-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/patient.jsp loads" classname="functional.spec.ts" time="0.745">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:41:5 › UI route /admin/patient.jsp loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      42 |   const response = await page.goto(`${baseUrl}/admin/patient.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      43 |   if (response.status() >= 400) {
+    > 44 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      45 |   }
+      46 |   expect(response.status()).toBeLessThan(400);
+      47 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:44:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-patient-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-patient-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/view_doctor.jsp loads" classname="functional.spec.ts" time="0.731">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:53:5 › UI route /admin/view_doctor.jsp loads ──────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      54 |   const response = await page.goto(`${baseUrl}/admin/view_doctor.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      55 |   if (response.status() >= 400) {
+    > 56 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      57 |   }
+      58 |   expect(response.status()).toBeLessThan(400);
+      59 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:56:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-view-doctor-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-view-doctor-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin_login.jsp loads" classname="functional.spec.ts" time="0.745">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:65:5 › UI route /admin_login.jsp loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      66 |   const response = await page.goto(`${baseUrl}/admin_login.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      67 |   if (response.status() >= 400) {
+    > 68 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      69 |   }
+      70 |   expect(response.status()).toBeLessThan(400);
+      71 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:68:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-login-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-login-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /change_password.jsp loads" classname="functional.spec.ts" time="0.776">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-change-password-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:77:5 › UI route /change_password.jsp loads ────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      78 |   const response = await page.goto(`${baseUrl}/change_password.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      79 |   if (response.status() >= 400) {
+    > 80 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      81 |   }
+      82 |   expect(response.status()).toBeLessThan(400);
+      83 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:80:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-change-password-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-change-password-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/comment.jsp loads" classname="functional.spec.ts" time="1.961">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:89:5 › UI route /doctor/comment.jsp loads ─────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      90 |   const response = await page.goto(`${baseUrl}/doctor/comment.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      91 |   if (response.status() >= 400) {
+    > 92 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      93 |   }
+      94 |   expect(response.status()).toBeLessThan(400);
+      95 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:92:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-comment-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-comment-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/edit_profile.jsp loads" classname="functional.spec.ts" time="0.793">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:101:5 › UI route /doctor/edit_profile.jsp loads ───────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      102 |   const response = await page.goto(`${baseUrl}/doctor/edit_profile.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      103 |   if (response.status() >= 400) {
+    > 104 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      105 |   }
+      106 |   expect(response.status()).toBeLessThan(400);
+      107 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:104:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-edit-profile-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-edit-profile-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/index.jsp loads" classname="functional.spec.ts" time="0.764">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:113:5 › UI route /doctor/index.jsp loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      114 |   const response = await page.goto(`${baseUrl}/doctor/index.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      115 |   if (response.status() >= 400) {
+    > 116 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      117 |   }
+      118 |   expect(response.status()).toBeLessThan(400);
+      119 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:116:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-index-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-index-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/patient.jsp loads" classname="functional.spec.ts" time="0.78">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:125:5 › UI route /doctor/patient.jsp loads ────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      126 |   const response = await page.goto(`${baseUrl}/doctor/patient.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      127 |   if (response.status() >= 400) {
+    > 128 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      129 |   }
+      130 |   expect(response.status()).toBeLessThan(400);
+      131 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:128:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-patient-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-patient-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor_login.jsp loads" classname="functional.spec.ts" time="0.837">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:137:5 › UI route /doctor_login.jsp loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      138 |   const response = await page.goto(`${baseUrl}/doctor_login.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      139 |   if (response.status() >= 400) {
+    > 140 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      141 |   }
+      142 |   expect(response.status()).toBeLessThan(400);
+      143 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:140:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-login-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-login-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /index.jsp loads" classname="functional.spec.ts" time="0.798">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-index-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:149:5 › UI route /index.jsp loads ─────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      150 |   const response = await page.goto(`${baseUrl}/index.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      151 |   if (response.status() >= 400) {
+    > 152 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      153 |   }
+      154 |   expect(response.status()).toBeLessThan(400);
+      155 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:152:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-index-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-index-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /signup.jsp loads" classname="functional.spec.ts" time="0.826">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-signup-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:161:5 › UI route /signup.jsp loads ────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      162 |   const response = await page.goto(`${baseUrl}/signup.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      163 |   if (response.status() >= 400) {
+    > 164 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      165 |   }
+      166 |   expect(response.status()).toBeLessThan(400);
+      167 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:164:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-signup-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-signup-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /user_appointment.jsp loads" classname="functional.spec.ts" time="0.795">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:173:5 › UI route /user_appointment.jsp loads ──────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      174 |   const response = await page.goto(`${baseUrl}/user_appointment.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      175 |   if (response.status() >= 400) {
+    > 176 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      177 |   }
+      178 |   expect(response.status()).toBeLessThan(400);
+      179 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:176:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-appointment-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-appointment-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /user_login.jsp loads" classname="functional.spec.ts" time="0.826">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-login-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:185:5 › UI route /user_login.jsp loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      186 |   const response = await page.goto(`${baseUrl}/user_login.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      187 |   if (response.status() >= 400) {
+    > 188 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      189 |   }
+      190 |   expect(response.status()).toBeLessThan(400);
+      191 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:188:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-login-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-login-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /view_appointment.jsp loads" classname="functional.spec.ts" time="0.794">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-jsp-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-jsp-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-jsp-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-jsp-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:197:5 › UI route /view_appointment.jsp loads ──────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      198 |   const response = await page.goto(`${baseUrl}/view_appointment.jsp`, { waitUntil: 'networkidle', timeout: 15000 });
+      199 |   if (response.status() >= 400) {
+    > 200 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      201 |   }
+      202 |   expect(response.status()).toBeLessThan(400);
+      203 |   const content = await page.content();
+        at C:\migrations\workspace_restores\21cdda80-218e-421d-b701-d84f37b55500\tests-20260702-091551-60b5eed3\.functional_tests\playwright\functional.spec.ts:200:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-jsp-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-jsp-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-view-appointment-jsp-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-jsp-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-view-appointment-jsp-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
